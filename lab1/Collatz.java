@@ -1,16 +1,18 @@
 /** Class that prints the Collatz sequence starting from a given number.
- *  @author YOUR NAME HERE
+ *  @author yui morii
  */
 public class Collatz {
 
     /** Buggy implementation of nextNumber! */
     public static int nextNumber(int n) {
-        if (n  == 128) {
-            return 1;
-        } else if (n == 5) {
-            return 3 * n + 1;
-        } else {
-            return n * 2;
+        /**return the next number in the collatz sequence.
+         * so if n is eveen, return n/2, and if n is odd, return 3n + 1
+         * for example, if n is 5, should return 3*5+1 = 16, and if n is 16, should return 16/2 = 8
+         */
+        if(n%2 ==0){
+            return n/2;
+        }else{
+            return 3*n+1;
         }
     }
 
