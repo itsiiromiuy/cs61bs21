@@ -3,16 +3,17 @@
  */
 public class Collatz {
 
-    /** Buggy implementation of nextNumber! */
+    /**
+     * Returns the next number in the Collatz sequence.
+     * So if n is even, returns n/2. If n is odd, returns 3*n + 1.
+     * @param n the current number in the sequence
+     * @return the next number in the Collatz sequence
+     */
     public static int nextNumber(int n) {
-        /**return the next number in the collatz sequence.
-         * so if n is eveen, return n/2, and if n is odd, return 3n + 1
-         * for example, if n is 5, should return 3*5+1 = 16, and if n is 16, should return 16/2 = 8
-         */
-        if(n%2 ==0){
-            return n/2;
-        }else{
-            return 3*n+1;
+        if(n % 2 == 0) {
+            return n / 2;
+        } else {
+            return 3 * n + 1;
         }
     }
 
