@@ -1,11 +1,8 @@
 package game2048;
 
-import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Formatter;
 import java.util.Iterator;
-import java.util.List;
-import java.util.Random;
 
 /**
  * @author hug
@@ -26,7 +23,7 @@ public class Board implements Iterable<Tile> {
         viewPerspective = s;
     }
 
-    /** Create a board where RAWVALUES hold the values of the tiles on the board 
+    /** Create a board where RAWVALUES hold the values of the tiles on the board
      * (0 is null) with a current score of SCORE and the viewing perspective set to north. */
     public Board(int[][] rawValues, int score) {
         int size = rawValues.length;
